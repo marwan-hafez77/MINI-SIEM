@@ -1,0 +1,75 @@
+# SentinelAI Mini SIEM - Dark SOC Dashboard Theme
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#2563EB"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#131C31"
+codeBackgroundColor = "#0F172A"
+textColor = "#E2E8F0"
+linkColor = "#38BDF8"
+borderColor = "#26344D"
+codeTextColor = "#CBD5E1"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "6px"
+buttonRadius = "6px"
+
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["28px", "22px", "18px", "16px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+linkUnderline = false
+
+redColor = "#F87171"
+orangeColor = "#FB923C"
+yellowColor = "#FBBF24"
+greenColor = "#34D399"
+blueColor = "#38BDF8"
+violetColor = "#A78BFA"
+grayColor = "#94A3B8"
+
+chartCategoricalColors = [
+    "#38BDF8",
+    "#F87171",
+    "#FB923C",
+    "#FBBF24",
+    "#34D399",
+    "#A78BFA",
+    "#60A5FA",
+    "#94A3B8",
+]
+
+chartSequentialColors = [
+    "#0C4A6E",
+    "#075985",
+    "#0369A1",
+    "#0284C7",
+    "#0EA5E9",
+    "#38BDF8",
+    "#7DD3FC",
+    "#BAE6FD",
+    "#E0F2FE",
+    "#F0F9FF",
+]
+
+dataframeBorderColor = "#26344D"
+dataframeHeaderBackgroundColor = "#131C31"
+
+[theme.sidebar]
+backgroundColor = "#080D1A"
+secondaryBackgroundColor = "#131C31"
+codeBackgroundColor = "#0F172A"
+textColor = "#E2E8F0"
+borderColor = "#26344D"
+primaryColor = "#2563EB"
